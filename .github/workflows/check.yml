@@ -2,7 +2,7 @@ name: Check opportunity pages
 
 on:
   schedule:
-    - cron: "0 12  * * *"   # every day 12 PM
+    - cron: "0 8  * * *"   # every day 12 PM
   workflow_dispatch:        # lets you press "Run workflow" manually
 
 permissions:
