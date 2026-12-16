@@ -370,19 +370,19 @@
   "last_checked": "2026-12-16"
  },
  "https://med.stanford.edu/cvi/education/cvi-summer-research-program.html": {
-  "sig": "616e3b2daf246727",
+  "sig": "cb0114597566073d",
   "key_lines": [
+   "Applications due December 18, 2026 11:59 PM UTC.",
+   "Letters of Recommendation Submission deadline is January 3, 2027 11:59 pm UTC.",
+   "Application deadline: December 18, 2026",
+   "Submission deadline: January 3, 2027."
+  ],
+  "last_changed": "2026-12-16",
+  "prev_key_lines": [
    "Applications due December 18, 2026 11:59 PM PST",
    "Letters of Recommendation Submission deadline is January 3, 2027 11:59 pm PST.",
    "Application deadline: December 18, 2026",
    "Submission deadline: January 3, 2027."
-  ],
-  "last_changed": "2026-11-03",
-  "prev_key_lines": [
-   "Applications due December 18, 2026 11:59 PM PST",
-   "Letters of Recommendation Submission deadline is January 3, 2027 11:59 pm PST.",
-   "Application deadline: December 19, 2025",
-   "Submission deadline: January 5, 2026"
   ],
   "last_checked": "2026-12-16"
  },
@@ -570,12 +570,14 @@
   "last_checked": "2026-12-16"
  },
  "https://www.bu.edu/photonics-programs/reu/apply/": {
-  "sig": "da52f41e6129ee1f",
+  "sig": "5fe35428ce90cee1",
   "key_lines": [
+   "The application is available here from December 15 – March 15."
+  ],
+  "last_changed": "2026-12-16",
+  "prev_key_lines": [
    "Our joint REU application will be available here from December 15 – March 15."
   ],
-  "last_changed": "",
-  "prev_key_lines": [],
   "last_checked": "2026-12-16"
  },
  "https://quantumfoundry.ucsb.edu/education/undergraduate": {
